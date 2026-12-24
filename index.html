@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Padaria Regen</title>
+  <style>
+    :root { --bg: #fff8ef; --ink: #3b2414; --accent: #c45c26; --card: #fff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: var(--bg); color: var(--ink); }
+    header.hero { padding: 4rem 1.5rem; text-align: center; background: linear-gradient(#f3d2a2, var(--bg)); }
+    header.hero .place { letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.85rem; }
+    header.hero h1 { font-size: 2.6rem; margin: 0.4rem 0; }
+    header.hero .headline { font-size: 1.2rem; }
+    a.cta { display: inline-block; margin-top: 1rem; padding: 0.75rem 1.25rem; background: var(--accent); color: #fff; text-decoration: none; border-radius: 999px; }
+    section { max-width: 880px; margin: 0 auto; padding: 2rem 1.5rem; }
+    section h2 { color: var(--accent); }
+    .cards { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+    .cards article { background: var(--card); padding: 1rem; border-radius: 12px; box-shadow: 0 8px 24px rgba(59, 36, 20, 0.08); }
+    .photos { min-height: 80px; }
+    footer { text-align: center; padding: 2rem 1.5rem 3rem; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <p class="place">Gonzaga, Santos</p>
+    <h1>Padaria Regen</h1>
+    <p class="headline">Padaria Regen</p>
+    <a class="cta" href="https://wa.me/5513994162504">Chamar no WhatsApp</a>
+  </header>
+  <section id="sobre">
+    <h2>Sobre</h2>
+    <p>Padaria Regen em Gonzaga, Santos.</p>
+  </section>
+  <section id="servicos">
+    <h2>Serviços</h2>
+    <div class="cards">
+      <article><h3>Pães do dia</h3><p>Fornada fresca todas as manhãs.</p></article>
+      <article><h3>Encomendas</h3><p>Bolos e salgados para festas do bairro.</p></article>
+      <article><h3>Café</h3><p>Pão na chapa e café passado na hora.</p></article>
+    </div>
+  </section>
+  <section id="fotos" class="photos">
+    <h2>Fotos</h2>
+    <p>O forno, o balcão e o movimento da padaria.</p>
+  </section>
+  <section id="contato">
+    <h2>Contato WhatsApp</h2>
+    <p>Fale com a Padaria Regen pelo WhatsApp.</p>
+    <a class="cta" href="https://wa.me/5513994162504">Chamar no WhatsApp</a>
+  </section>
+  <footer>Padaria Regen · Gonzaga, Santos</footer>
+</body>
+</html>
